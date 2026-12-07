@@ -1,0 +1,7 @@
+#ifndef FORGE_OPENCL_HEADERS_H
+#define FORGE_OPENCL_HEADERS_H
+
+#define CL_TARGET_OPENCL_VERSION 310
+#include <CL/cl.h>
+
+#endif
